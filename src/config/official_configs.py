@@ -496,8 +496,19 @@ class LPMMKnowledgeConfig(ConfigBase):
 
 @dataclass
 class MemoryConfig:
+    """记忆系统配置类"""
+
     enable_memory: bool = False
+    """是否启用记忆系统"""
+
     memory_ban_words: List[str] = field(default_factory=list)
+    """记忆系统的禁用词列表"""
+
     memory_forget_time: int = 24
+    """记忆遗忘时间（小时）"""
+
     forget_memory_interval: int = 3600
+    """遗忘记忆的间隔时间（秒）"""
+
     memory_forget_percentage: float = 0.1
+    """记忆遗忘比例（0-1之间）"""
