@@ -48,6 +48,11 @@ private_plan_style = """请你根据聊天内容,用户的最新消息和以下�
 
 [memory]
 enable_memory = true
+# 记忆系统相关配置
+memory_ban_words = []  # 记忆系统的禁用词列表
+memory_forget_time = 24  # 记忆遗忘时间（小时）
+forget_memory_interval = 3600  # 遗忘记忆的间隔时间（秒）
+memory_forget_percentage = 0.1  # 记忆遗忘比例（0-1之间）
 
 [expression]
 # 表达学习配置

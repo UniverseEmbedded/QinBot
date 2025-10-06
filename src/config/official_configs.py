@@ -1,7 +1,7 @@
 import re
 
 from dataclasses import dataclass, field
-from typing import Literal, Optional
+from typing import Literal, Optional, List
 
 from src.config.config_base import ConfigBase
 
@@ -497,6 +497,7 @@ class LPMMKnowledgeConfig(ConfigBase):
 @dataclass
 class MemoryConfig:
     enable_memory: bool = False
-    # 你可以预留更多选项（需要的话再接入逻辑）：
-    # sync_interval_sec: int = 300
-    # ban_words: List[str] = field(default_factory=list)
+    memory_ban_words: List[str] = field(default_factory=list)
+    memory_forget_time: int = 24
+    forget_memory_interval: int = 3600
+    memory_forget_percentage: float = 0.1
