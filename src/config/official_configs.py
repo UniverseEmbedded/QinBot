@@ -495,7 +495,7 @@ class LPMMKnowledgeConfig(ConfigBase):
     """嵌入向量维度，应该与模型的输出维度一致"""
 
 @dataclass
-class MemoryConfig:
+class MemoryConfig(ConfigBase):
     """记忆系统配置类"""
 
     enable_memory: bool = False
