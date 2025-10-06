@@ -493,3 +493,10 @@ class LPMMKnowledgeConfig(ConfigBase):
 
     embedding_dimension: int = 1024
     """嵌入向量维度，应该与模型的输出维度一致"""
+
+@dataclass
+class MemoryConfig:
+    enable_memory: bool = False
+    # 你可以预留更多选项（需要的话再接入逻辑）：
+    # sync_interval_sec: int = 300
+    # ban_words: List[str] = field(default_factory=list)

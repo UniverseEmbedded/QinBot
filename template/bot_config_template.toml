@@ -46,6 +46,9 @@ private_plan_style = """请你根据聊天内容,用户的最新消息和以下�
 2.如果相同的内容已经被执行，请不要重复执行
 3.某句话如果已经被回复过，不要重复回复"""
 
+[memory]
+enable_memory = true
+
 [expression]
 # 表达学习配置
 learning_list = [ # 表达学习配置列表，支持按聊天流配置
