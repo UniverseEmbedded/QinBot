@@ -1,6 +1,6 @@
 
 from src.chat.utils.prompt_builder import Prompt
-# from src.chat.memory_system.memory_activator import MemoryActivator
+from src.chat.memory_system.memory_activator import MemoryActivator
 
 
 
